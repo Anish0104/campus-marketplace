@@ -13,6 +13,8 @@ Software Engineering (14:332:452/567), Fall 2026, Group 13.
 | Photos | Cloudinary |
 | CI | GitHub Actions |
 
+See [Deployment](docs/DEPLOYMENT.md) for the Vercel, Render, Atlas, and Cloudinary setup.
+
 ## Requirements
 
 - Node.js 20.9 or newer (22 or 24 LTS recommended): `node -v`
